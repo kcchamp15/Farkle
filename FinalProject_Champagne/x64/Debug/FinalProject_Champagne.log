@@ -1,0 +1,8 @@
+﻿  DiceRoller.cpp
+  GameLoop.cpp
+C:\Users\Casey\OneDrive - SNHU\C++ Development\Week 7\FinalProject_Champagne\GameLoop.cpp(77,23): warning C4244: 'initializing': conversion from '__int64' to 'int', possible loss of data
+C:\Users\Casey\OneDrive - SNHU\C++ Development\Week 7\FinalProject_Champagne\GameLoop.cpp(146,20): warning C4244: 'initializing': conversion from '__int64' to 'int', possible loss of data
+  GameMain.cpp
+  TrackScores.cpp
+  Generating Code...
+  FinalProject_Champagne.vcxproj -> C:\Users\Casey\OneDrive - SNHU\C++ Development\Week 7\FinalProject_Champagne\x64\Debug\FinalProject_Farkle_Champagne.exe

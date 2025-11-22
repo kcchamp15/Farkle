@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Casey\\OneDrive - SNHU\\C\u002B\u002B Development\\Week 7\\FinalProject_Champagne\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Casey\\OneDrive - SNHU\\C\u002B\u002B Development\\Week 7\\FinalProject_Champagne\\FinalProject_Champagne\\GameLoop.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:FinalProject_Champagne\\GameLoop.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Casey\\OneDrive - SNHU\\C\u002B\u002B Development\\Week 7\\FinalProject_Champagne\\FinalProject_Champagne\\GameMain.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:FinalProject_Champagne\\GameMain.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Casey\\OneDrive - SNHU\\C\u002B\u002B Development\\Week 7\\FinalProject_Champagne\\FinalProject_Champagne\\GameLoop.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:FinalProject_Champagne\\GameLoop.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Casey\\OneDrive - SNHU\\C\u002B\u002B Development\\Week 7\\FinalProject_Champagne\\FinalProject_Champagne\\TrackScores.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:FinalProject_Champagne\\TrackScores.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Casey\\OneDrive - SNHU\\C\u002B\u002B Development\\Week 7\\FinalProject_Champagne\\FinalProject_Champagne\\TrackScores.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:FinalProject_Champagne\\TrackScores.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Casey\\OneDrive - SNHU\\C\u002B\u002B Development\\Week 7\\FinalProject_Champagne\\FinalProject_Champagne\\DiceRoller.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:FinalProject_Champagne\\DiceRoller.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Casey\\OneDrive - SNHU\\C\u002B\u002B Development\\Week 7\\FinalProject_Champagne\\FinalProject_Champagne\\DiceRoller.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:FinalProject_Champagne\\DiceRoller.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Casey\\OneDrive - SNHU\\C\u002B\u002B Development\\Week 7\\FinalProject_Champagne\\FinalProject_Champagne\\PlayerChoices.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:FinalProject_Champagne\\PlayerChoices.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GameMain.cpp",
+              "DocumentMoniker": "C:\\Users\\Casey\\OneDrive - SNHU\\C\u002B\u002B Development\\Week 7\\FinalProject_Champagne\\FinalProject_Champagne\\GameMain.cpp",
+              "RelativeDocumentMoniker": "FinalProject_Champagne\\GameMain.cpp",
+              "ToolTip": "C:\\Users\\Casey\\OneDrive - SNHU\\C\u002B\u002B Development\\Week 7\\FinalProject_Champagne\\FinalProject_Champagne\\GameMain.cpp",
+              "RelativeToolTip": "FinalProject_Champagne\\GameMain.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-06-22T22:09:44.074Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GameLoop.cpp",
+              "DocumentMoniker": "C:\\Users\\Casey\\OneDrive - SNHU\\C\u002B\u002B Development\\Week 7\\FinalProject_Champagne\\FinalProject_Champagne\\GameLoop.cpp",
+              "RelativeDocumentMoniker": "FinalProject_Champagne\\GameLoop.cpp",
+              "ToolTip": "C:\\Users\\Casey\\OneDrive - SNHU\\C\u002B\u002B Development\\Week 7\\FinalProject_Champagne\\FinalProject_Champagne\\GameLoop.cpp",
+              "RelativeToolTip": "FinalProject_Champagne\\GameLoop.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKcBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-06-22T22:09:22.005Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GameLoop.h",
+              "DocumentMoniker": "C:\\Users\\Casey\\OneDrive - SNHU\\C\u002B\u002B Development\\Week 7\\FinalProject_Champagne\\FinalProject_Champagne\\GameLoop.h",
+              "RelativeDocumentMoniker": "FinalProject_Champagne\\GameLoop.h",
+              "ToolTip": "C:\\Users\\Casey\\OneDrive - SNHU\\C\u002B\u002B Development\\Week 7\\FinalProject_Champagne\\FinalProject_Champagne\\GameLoop.h",
+              "RelativeToolTip": "FinalProject_Champagne\\GameLoop.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-06-22T22:09:48.288Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TrackScores.cpp",
+              "DocumentMoniker": "C:\\Users\\Casey\\OneDrive - SNHU\\C\u002B\u002B Development\\Week 7\\FinalProject_Champagne\\FinalProject_Champagne\\TrackScores.cpp",
+              "RelativeDocumentMoniker": "FinalProject_Champagne\\TrackScores.cpp",
+              "ToolTip": "C:\\Users\\Casey\\OneDrive - SNHU\\C\u002B\u002B Development\\Week 7\\FinalProject_Champagne\\FinalProject_Champagne\\TrackScores.cpp",
+              "RelativeToolTip": "FinalProject_Champagne\\TrackScores.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-06-22T22:09:45.862Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TrackScores.h",
+              "DocumentMoniker": "C:\\Users\\Casey\\OneDrive - SNHU\\C\u002B\u002B Development\\Week 7\\FinalProject_Champagne\\FinalProject_Champagne\\TrackScores.h",
+              "RelativeDocumentMoniker": "FinalProject_Champagne\\TrackScores.h",
+              "ToolTip": "C:\\Users\\Casey\\OneDrive - SNHU\\C\u002B\u002B Development\\Week 7\\FinalProject_Champagne\\FinalProject_Champagne\\TrackScores.h",
+              "RelativeToolTip": "FinalProject_Champagne\\TrackScores.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-06-22T22:09:47.657Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DiceRoller.cpp",
+              "DocumentMoniker": "C:\\Users\\Casey\\OneDrive - SNHU\\C\u002B\u002B Development\\Week 7\\FinalProject_Champagne\\FinalProject_Champagne\\DiceRoller.cpp",
+              "RelativeDocumentMoniker": "FinalProject_Champagne\\DiceRoller.cpp",
+              "ToolTip": "C:\\Users\\Casey\\OneDrive - SNHU\\C\u002B\u002B Development\\Week 7\\FinalProject_Champagne\\FinalProject_Champagne\\DiceRoller.cpp",
+              "RelativeToolTip": "FinalProject_Champagne\\DiceRoller.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-06-22T22:09:45.027Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DiceRoller.h",
+              "DocumentMoniker": "C:\\Users\\Casey\\OneDrive - SNHU\\C\u002B\u002B Development\\Week 7\\FinalProject_Champagne\\FinalProject_Champagne\\DiceRoller.h",
+              "RelativeDocumentMoniker": "FinalProject_Champagne\\DiceRoller.h",
+              "ToolTip": "C:\\Users\\Casey\\OneDrive - SNHU\\C\u002B\u002B Development\\Week 7\\FinalProject_Champagne\\FinalProject_Champagne\\DiceRoller.h",
+              "RelativeToolTip": "FinalProject_Champagne\\DiceRoller.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-06-22T22:09:46.743Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PlayerChoices.h",
+              "DocumentMoniker": "C:\\Users\\Casey\\OneDrive - SNHU\\C\u002B\u002B Development\\Week 7\\FinalProject_Champagne\\FinalProject_Champagne\\PlayerChoices.h",
+              "RelativeDocumentMoniker": "FinalProject_Champagne\\PlayerChoices.h",
+              "ToolTip": "C:\\Users\\Casey\\OneDrive - SNHU\\C\u002B\u002B Development\\Week 7\\FinalProject_Champagne\\FinalProject_Champagne\\PlayerChoices.h",
+              "RelativeToolTip": "FinalProject_Champagne\\PlayerChoices.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-06-22T22:09:48.782Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
